@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practical Agency</title>
+<meta name="description" content="An open kit for putting AI in the hands of frontline public workers. Tools, built from the floor up.">
+<style>
+  *, *::before, *::after { box-sizing: border-box; font-variant-numeric: tabular-nums; }
+  :root { --ink: #1d1b18; --paper: #f4efe6; --card: #fffdf8; --line: #d9d1c2; --muted: #5d574d; --accent: #c2410c; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  header { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 20px 6vw; border-bottom: 1px solid var(--line); }
+  .brand { font-weight: 800; letter-spacing: .02em; font-size: 1.1rem; }
+  nav a { margin-left: 24px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: .95rem; }
+  nav a:hover { color: var(--accent); }
+  section { padding: 72px 6vw; border-bottom: 1px solid var(--line); }
+  .hero { padding: 110px 6vw 96px; }
+  h1 { font-size: clamp(2.6rem, 7vw, 5.6rem); line-height: 1.02; margin: 0 0 24px; letter-spacing: -.02em; max-width: 14ch; }
+  h2 { font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 20px; }
+  .lede { font-size: clamp(1.2rem, 2.2vw, 1.6rem); max-width: 34ch; margin: 0 0 32px; }
+  .prose { max-width: 62ch; }
+  .prose p { margin: 0 0 1em; }
+  .btn { display: inline-block; padding: 14px 26px; border-radius: 6px; font-weight: 700; text-decoration: none; background: var(--ink); color: var(--paper); }
+  .btn:hover { background: var(--accent); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 24px; box-shadow: 0 1px 2px rgba(29,27,24,.08), 0 8px 20px rgba(29,27,24,.05); }
+  .card h3 { margin: 0 0 8px; font-size: 1.15rem; }
+  .card p { margin: 0; color: var(--muted); font-size: 1rem; }
+  .card .n { display: block; font-size: .8rem; font-weight: 800; color: var(--accent); margin-bottom: 10px; }
+  footer { padding: 32px 6vw 48px; color: var(--muted); font-size: .95rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  @media (max-width: 640px) { nav a { margin-left: 14px; } section { padding: 52px 6vw; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">PRACTICAL AGENCY</div>
+  <nav><a href="#about">About</a><a href="#kit">The kit</a><a href="#start">Start</a><a href="https://github.com/practicalagency">GitHub</a></nav>
+</header>
+
+<section class="hero">
+  <h1>Damn theory. Forget hype.</h1>
+  <p class="lede">An open kit for putting AI in the hands of frontline public workers.</p>
+  <a class="btn" href="https://github.com/practicalagency/practical-agency">Read the kit on GitHub</a>
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <div class="prose">
+    <p>Tools. That is what AI is to the people who do the work. A tool is only as good as the hands it is built for, and most AI tools get built for a desk.</p>
+    <p>Practical Agency is an independent, open project. It is for the trades, technicians, clerks and trainees in small public and civic organizations: trade schools, maritime and technical academies, local agencies, community nonprofits. These are the people who get a login and a slide deck, then go back to work.</p>
+    <p>Everything is built in the open, including what fails. If you cannot pay a consultant to close the gap, this is for you.</p>
+  </div>
+</section>
+
+<section id="kit">
+  <h2>The kit</h2>
+  <div class="grid">
+    <div class="card"><span class="n">01</span><h3>Playbook</h3><p>Sort each step of a job into one of three lanes: automated and fixed, automated and probabilistic, or human. Not every step needs AI.</p></div>
+    <div class="card"><span class="n">02</span><h3>Showcase</h3><p>A gallery where staff can see what an AI agent does and try it, on platforms a small organization already has.</p></div>
+    <div class="card"><span class="n">03</span><h3>Training</h3><p>Short, hands-on lessons for people who work on their feet, not at a desk.</p></div>
+    <div class="card"><span class="n">04</span><h3>Rickover principles</h3><p>Plan for failure. Know who owns the result. Keep a human who knows the work in charge.</p></div>
+  </div>
+</section>
+
+<section id="start">
+  <h2>How to start</h2>
+  <div class="prose">
+    <p>Read the three lanes in the playbook. Pick one job your crew does every week. Sort each step into a lane. Most steps will not need AI, and that is the point. Then build the smallest tool that takes one step off somebody's plate, with the person who knows that step.</p>
+    <p><a href="https://github.com/practicalagency/practical-agency">github.com/practicalagency/practical-agency</a></p>
+  </div>
+</section>
+
+<footer><span>Practical Agency. Tools, built from the floor up.</span><span>Open source under the MIT license.</span></footer>
+</body>
+</html>
