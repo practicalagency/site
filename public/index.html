@@ -81,15 +81,28 @@ ol { margin: 0; padding-left: 1.3em; display: grid; gap: var(--pa-space-1); }
 .sw { padding: var(--pa-space-3) var(--pa-space-2); box-shadow: inset 0 0 0 1px rgb(38 40 43 / .12); }
 .sws { align-self: stretch; display: grid; gap: var(--pa-space-2); grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); }
 @media print { body { background: #fff; padding: 0; display: block; } body > :not(#tool), #tool .btns, #tool .f { display: none !important; } #tool { padding: 0; min-height: 0; margin: 0; } #tool .sheet { box-shadow: none; background: #fff; } }
+/* portrait: folders bleed off the left edge of the screen */
+@media screen and (orientation: portrait) {
+  body { padding-left: 0; }
+  body > .folder, body > .form, body > .foot { --dx: 0px; left: 0; margin-left: 0; border-top-left-radius: 0; border-bottom-left-radius: 0; }
+  .folder .f.back, .folder .f.front, .form::before { border-top-left-radius: 0; border-bottom-left-radius: 0; }
+}
+/* phone: the name is the largest type, then the tagline, then a clear step down to body */
+@media screen and (max-width: 600px) {
+  body { font-size: 1.0625rem; }
+  .stamp { font-size: 8.8vw; line-height: 1.02; }
+  h1 { font-size: 6.6vw; }
+  h3 { font-size: 1.5rem; }
+}
 </style>
 
 <section class="folder" data-tab="Home" data-papers="tool play train">
   <div class="sheet">
-    <nav aria-label="Sections"><a href="#about">About</a><a href="#kit">The kit</a><a href="#start">Start</a><a href="#contact">Contact</a><a href="https://github.com/practicalagency">GitHub</a></nav>
+    <nav aria-label="Sections"><a href="#about">About</a><a href="#kit">The Kit</a><a href="#start">Start</a><a href="#contact">Contact</a><a href="https://github.com/practicalagency">GitHub</a></nav>
     <span class="stamp">PRACTICAL AGENCY</span>
     <h1>It's your work. Own it.</h1>
     <p>An open kit for putting AI in the hands of frontline public workers.</p>
-    <div class="row btns"><a class="note" href="https://github.com/practicalagency/practical-agency">Read the kit on GitHub</a><a class="note alt" href="#start">How to start</a></div>
+    <div class="row btns"><a class="note" href="https://github.com/practicalagency/practical-agency">Read the kit on GitHub<span aria-hidden="true">&nbsp;&#8599;&#xFE0E;</span></a><a class="note alt" href="#start">How to start<span aria-hidden="true">&nbsp;&#8595;&#xFE0E;</span></a></div>
   </div>
 </section>
 
@@ -103,7 +116,7 @@ ol { margin: 0; padding-left: 1.3em; display: grid; gap: var(--pa-space-1); }
 </section>
 
 <section class="form" id="kit">
-  <header><h3>The kit</h3><span class="dressing">FORM PA-03 &nbsp; REV A</span></header>
+  <header><h3>The Kit</h3><span class="dressing">FORM PA-03 &nbsp; REV A</span></header>
   <div class="checks">
     <div class="check"><i class="box" aria-hidden="true"></i><div class="sticker" style="--c:var(--pa-sheet-playbook-line)" aria-hidden="true"><div class="micro"><span>PRACTICAL AGENCY</span><span>0001</span></div><b>PLAYBOOK</b><i class="line"></i><div class="code"></div><div class="micro"><span>FORM 01</span><span>REV A</span></div></div><h3>Playbook</h3><p>Sort each step of a job into one of three lanes: automated and fixed, automated and probabilistic, or human. Not every step needs AI.</p></div>
     <div class="check"><i class="box" aria-hidden="true"></i><div class="sticker" style="--c:var(--pa-sheet-tool-line)" aria-hidden="true"><div class="micro"><span>PRACTICAL AGENCY</span><span>0002</span></div><b>SHOWCASE</b><i class="line"></i><div class="code"></div><div class="micro"><span>FORM 01</span><span>REV A</span></div></div><h3>Showcase</h3><p>A gallery where staff can see what an AI agent does and try it, on platforms a small organization already has.</p></div>
@@ -122,7 +135,7 @@ ol { margin: 0; padding-left: 1.3em; display: grid; gap: var(--pa-space-1); }
       <li>Sort each step into a lane. Most steps will not need AI, and that is the point.</li>
       <li>Then build the smallest tool that takes one step off somebody's plate, with the person who knows that step.</li>
     </ol>
-    <div class="row btns"><a class="note" href="https://github.com/practicalagency/practical-agency">Read the kit on GitHub</a></div>
+    <div class="row btns"><a class="note" href="https://github.com/practicalagency/practical-agency">Read the kit on GitHub<span aria-hidden="true">&nbsp;&#8599;&#xFE0E;</span></a></div>
     <span class="dressing">Checked by ____________ Date ______</span>
   </div>
 </section>
